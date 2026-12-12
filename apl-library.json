@@ -1,0 +1,20 @@
+{
+  "name": "unify",
+  "package": "unify",
+  "version": "1.0.0",
+  "title": "مكتبة unify للغة APL",
+  "description": "مكتبة unify للغة APL. كلمات عربية للغة APL تلف حزمة unify.",
+  "entry": "unify_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "unify"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "unify"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-unify"
+}
